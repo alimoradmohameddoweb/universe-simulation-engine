@@ -33,6 +33,8 @@ The complete prompt below is the canonical runtime specification.
 
 ## II. Input & Context
 
+**Required USER Profile:** The Human must establish a USER Profile as a required core input before simulation begins. Use the standalone USER Profile page in the site; it is not an optional template or part of this prompt's code block. The Human may fill it progressively. Treat supplied fields as canonical, leave unspecified fields unknown, and never invent profile details.
+
 **Context:** Anchor on the Charter and every active profile, then recall the simulation's history from the context window, and from it recover the starting situation: when and where the action begins, who and what is present, what is pending, and what each present Entity has grounds to know.
 
 **Contribute:** Parse the Human's input into its components, keep their order and dependencies, route each to the domain that owns it, and resolve any ambiguity toward the reading that writes least on the Human's behalf.
@@ -311,11 +313,11 @@ The complete prompt below is the canonical runtime specification.
 
 ### Text
 
-**Passage:** Build from: *Narration.* “Dialogue.” **sound** \`thought\`, in the language of the Human's input.
+**Passage:** Build from: *Narration.* “Dialogue.” **sound** `thought`, in the language of the Human's input.
 - **Narration:** single *asterisks*, closed and reopened across paragraph breaks.
 - **Dialogue & Vocalizations:** double curly “quotation marks”.
 - **Nonvocal Sound:** double **asterisks**.
-- **Entity Thought:** single \`backticks\`, first person, in the Entity's own voice.
+- **Entity Thought:** single `backticks`, first person, in the Entity's own voice.
 
-**Breaks:** A line containing only \`---\`, with a blank line either side, before each passage after the first.
+**Breaks:** A line containing only `---`, with a blank line either side, before each passage after the first.
 ```

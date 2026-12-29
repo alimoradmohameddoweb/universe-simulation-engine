@@ -8,7 +8,10 @@ icon: house
 
 ## Getting Started
 
-Copy the [USS Prompt](setup/prompt.md) into your model's **System Prompt**. This is the only essential USS resource.
+1. Copy the [USS Prompt](setup/prompt.md) into your model's **System Prompt**.
+2. Establish the required [USER Profile](character-templates/user-oc-profile.md) as a separate, canonical site resource. Fill it progressively; unspecified fields remain unknown.
+
+Both are core USS resources. The USER Profile is maintained on this site as its own page, not embedded in the prompt code block.
 
 ## System
 
@@ -22,10 +25,10 @@ An optional configuration reference, separate from the USS prompt.
 
 ## Templates
 
-Optional copy-ready character profiles. Use either template, both, or neither.
+The USER Profile is required. The NPC Profile is optional.
 
-* [**USER Profile**](character-templates/user-oc-profile.md)**:** Define the in-universe USER at setup or progressively.
-* [**NPC Profile**](character-templates/npc-creation-template.md)**:** Establish starting characteristics for independent Agents without scripting their future conduct.
+* [**USER Profile**](character-templates/user-oc-profile.md)**:** Required definition of the in-universe USER; establish it at setup and complete it progressively.
+* [**NPC Profile**](character-templates/npc-creation-template.md)**:** Optional starting template for independent Agents, without scripting their future conduct.
 
 ## Chat Tools
 

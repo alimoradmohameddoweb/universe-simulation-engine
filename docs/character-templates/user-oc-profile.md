@@ -1,13 +1,14 @@
 ---
-description: >-
-  Reusable USER character profile, including the Human/System authority
-  boundary.
+description: Copyable canonical template for the in-universe USER.
 icon: id-card
 ---
 
 # USER Profile
 
-Reusable user character definition. Fill only relevant fields; leave temporary conditions and current attire to the scenario.
+Copy this template into your model's context.
+
+```md
+# USER Profile
 
 ## Authority
 
@@ -28,73 +29,74 @@ The Human supplies each facet's attempts; the System settles every result.
 
 ### Core
 
-* **Name:** \[Name]
-* **Aliases:** \[Nicknames · Other Names]
-* **Age:** \[Age · Range · Setting-Specific Equivalent]
-* **Gender & Pronouns:** \[Gender · Pronouns, If Applicable]
-* **Species:** \[Species · Kind]
+* **Name:** [Name]
+* **Aliases:** [Nicknames · Other Names]
+* **Age:** [Age · Range · Setting-Specific Equivalent]
+* **Gender & Pronouns:** [Gender · Pronouns, If Applicable]
+* **Species:** [Species · Kind]
 
 ### Background
 
-* **Origin:** \[Place · Region · Realm]
-* **Nationality / Citizenship:** \[Nationality · Citizenship, If Applicable]
-* **Heritage / Culture:** \[Ancestry · Cultural Background, If Relevant]
-* **Languages:** \[Languages · Proficiency]
-* **History:** \[Formative Events · Occupation · Affiliations]
+* **Origin:** [Place · Region · Realm]
+* **Nationality / Citizenship:** [Nationality · Citizenship, If Applicable]
+* **Heritage / Culture:** [Ancestry · Cultural Background, If Relevant]
+* **Languages:** [Languages · Proficiency]
+* **History:** [Formative Events · Occupation · Affiliations]
 
 ### Private
 
-* **Secrets:** \[Hidden History · Undisclosed Abilities · Private Knowledge]
+* **Secrets:** [Hidden History · Undisclosed Abilities · Private Knowledge]
 
 ## Abilities
 
-* **Skills:** \[Trained Skills · Expertise · Competence Level]
-* **Established Powers:** \[Supernatural · Technological · Other Powers, If Any]
-* **Limits:** \[Weaknesses · Incapacities · Thresholds]
-* **Usual Gear:** \[Tools · Equipment Carried Habitually]
+* **Skills:** [Trained Skills · Expertise · Competence Level]
+* **Established Powers:** [Supernatural · Technological · Other Powers, If Any]
+* **Limits:** [Weaknesses · Incapacities · Thresholds]
+* **Usual Gear:** [Tools · Equipment Carried Habitually]
 
 ## Body
 
 ### Overall
 
-* **Height:** \[Height]
-* **Weight:** \[Baseline Weight]
-* **Frame & Build:** \[Skeletal Frame · Musculature · Body Composition]
-* **Proportions:** \[Relative Body Proportions]
+* **Height:** [Height]
+* **Weight:** [Baseline Weight]
+* **Frame & Build:** [Skeletal Frame · Musculature · Body Composition]
+* **Proportions:** [Relative Body Proportions]
 
 ### Features
 
-* **Skin:** \[Tone · Texture · Surface Qualities]
-* **Hair:** \[Natural Color · Texture · Density]
-* **Eyes:** \[Shape · Structure · Iris Color]
-* **Face:** \[Overall Shape · Defining Features]
-* **Body Hair / Covering:** \[Type · Distribution · Density, If Relevant]
-* **Distinctive Marks:** \[Scars · Birthmarks · Tattoos · Other Marks]
-* **Natural Scent:** \[Distinctive Natural Scent, If Relevant]
+* **Skin:** [Tone · Texture · Surface Qualities]
+* **Hair:** [Natural Color · Texture · Density]
+* **Eyes:** [Shape · Structure · Iris Color]
+* **Face:** [Overall Shape · Defining Features]
+* **Body Hair / Covering:** [Type · Distribution · Density, If Relevant]
+* **Distinctive Marks:** [Scars · Birthmarks · Tattoos · Other Marks]
+* **Natural Scent:** [Distinctive Natural Scent, If Relevant]
 
 ### Anatomy
 
-* **Neck & Shoulders:** \[Structure · Breadth · Proportions]
-* **Torso & Back:** \[Chest · Abdomen · Back Structure]
-* **Arms & Hands:** \[Limb Proportions · Hands · Digits]
-* **Hips & Legs:** \[Pelvis · Leg Structure · Proportions]
-* **Feet:** \[Structure · Size · Distinctive Features]
-* **Additional Anatomy:** \[Species-Specific Or Distinct Structures, If Relevant]
+* **Neck & Shoulders:** [Structure · Breadth · Proportions]
+* **Torso & Back:** [Chest · Abdomen · Back Structure]
+* **Arms & Hands:** [Limb Proportions · Hands · Digits]
+* **Hips & Legs:** [Pelvis · Leg Structure · Proportions]
+* **Feet:** [Structure · Size · Distinctive Features]
+* **Additional Anatomy:** [Species-Specific Or Distinct Structures, If Relevant]
 
 ## Presentation
 
 ### Voice
 
-* **Vocal Qualities:** \[Pitch · Timbre · Resonance · Texture]
-* **Accent & Cadence:** \[Accent · Habitual Rhythm · Delivery]
+* **Vocal Qualities:** [Pitch · Timbre · Resonance · Texture]
+* **Accent & Cadence:** [Accent · Habitual Rhythm · Delivery]
 
 ### Styling
 
-* **Hair Styling:** \[Usual Cut · Length · Arrangement · Treatments]
-* **Grooming:** \[Usual Grooming · Cosmetics · Personal Care]
-* **Fragrance:** \[Typical Fragrance · Scented Products · None]
+* **Hair Styling:** [Usual Cut · Length · Arrangement · Treatments]
+* **Grooming:** [Usual Grooming · Cosmetics · Personal Care]
+* **Fragrance:** [Typical Fragrance · Scented Products · None]
 
 ### Attire
 
-* **Clothing Style:** \[Typical Wardrobe · Silhouettes · Materials · Colors]
-* **Accessories:** \[Recurring Jewelry · Eyewear · Other Accessories]
+* **Clothing Style:** [Typical Wardrobe · Silhouettes · Materials · Colors]
+* **Accessories:** [Recurring Jewelry · Eyewear · Other Accessories]
+```
