@@ -2,9 +2,9 @@
 
 * [Overview](README.md)
 
-## System <a href="#setup" id="setup"></a>
+## <i class="fa-microchip">:microchip:</i> System <a href="#setup" id="setup"></a>
 
-* [Prompt](setup/prompt.md)
+* [Universe Simulation System Prompt](setup/prompt.md)
 
 ## Generation Settings
 
@@ -15,11 +15,11 @@
 * [USER Profile](character-templates/user-oc-profile.md)
 * [NPC Profile](character-templates/npc-creation-template.md)
 
-## Chat Tools
+## <i class="fa-comments">:comments:</i> Chat Tools
 
 * [OOC & Commands](chat-tools/ooc-and-commands.md)
 * [Compaction](chat-tools/compaction.md)
 
-## Updates
+## <i class="fa-clock-rotate-left">:clock-rotate-left:</i> Updates
 
 * [Changelog](updates/changelog.md)
